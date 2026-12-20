@@ -73,7 +73,7 @@ routingRules: [
 
 ## No-Code Alternative
 
-If you don't want to create Slack apps, manage Incoming Webhook URLs, or maintain Apps Script triggers across forms, check out **[SlackRoute](https://slackroute.app)**—a 1-click OAuth Google Workspace add-on that posts Block Kit cards, supports conditional channel & teammate DM routing, and includes a forever-free tier (100 notifications/month).
+If you don't want to create Slack apps, manage Incoming Webhook URLs, or maintain Apps Script triggers across forms, check out **[SlackRoute](https://slackroute.app)**—a 1-click OAuth [Google Forms to Slack add-on on the Google Workspace Marketplace](https://workspace.google.com/marketplace/app/slack_notification_integration_for_googl/999987368326) that posts Block Kit cards, supports conditional channel & teammate DM routing, and includes a forever-free tier (100 notifications/month).
 
 ---
 
